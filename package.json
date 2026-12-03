@@ -1,0 +1,16 @@
+{
+  "name": "luzhu-floor-guide",
+  "version": "1.3.0",
+  "description": "桃園市蘆竹地政事務所樓層與空間配置互動語音導覽網站",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "audio:update": "node scripts/generate-audio.js",
+    "audio:mandarin": "node scripts/generate-audio.js --channel=mandarin",
+    "audio:taigi": "node scripts/generate-audio.js --channel=taigi",
+    "audio:force": "node scripts/generate-audio.js --force"
+  },
+  "dependencies": {
+    "msedge-tts": "^2.0.4"
+  }
+}
